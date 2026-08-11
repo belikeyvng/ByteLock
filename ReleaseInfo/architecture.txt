@@ -1,0 +1,24 @@
+┌─────────────────────────────┐
+        ByteLock UI
+└─────────────┬───────────────┘
+              │
+              ▼
+      renderer.js
+              │
+              ▼
+        preload.js
+              │
+              ▼
+         ipcMain
+              │
+              ▼
+        services/crypt.js
+              │
+              ▼
+      ByteLock.exe (C)
+              │
+              ▼
+        crypto.c (XOR)
+              │
+              ▼
+       Encrypted File
